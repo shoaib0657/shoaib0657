@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mohammadshoaibansari">LinkedIn</a> ·
   <a href="mailto:mdshoaibansari0307@gmail.com">Email</a> ·
+  <a href="https://leetcode.com/u/mdshoaibansari0307/">LeetCode</a> ·
   <a href="https://auth.geeksforgeeks.org/user/mdshoaibansari0307">GeeksforGeeks</a> ·
   <a href="https://www.instagram.com/shoaib_0657/">Instagram</a>
 </p>
