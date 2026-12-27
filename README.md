@@ -1,52 +1,52 @@
-<h1 align="center"> Hi there 👋, I'm Shoaib </h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shoaib0657&label=Profile%20Visits&color=blue&style=for-the-badge" alt="shoaib0657" /> </p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shoaib0657/shoaib0657/HEAD/assets/banner-dark.svg"><img src="https://raw.githubusercontent.com/shoaib0657/shoaib0657/HEAD/assets/banner-light.svg" width="100%" alt="Hi, I'm Shoaib. Software Engineer at Oracle. Backend systems, vector search, C++."></picture>
+</p>
 
-<img align="right" alt="GIF" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" width="360px"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammadshoaibansari">LinkedIn</a> ·
+  <a href="mailto:mdshoaibansari0307@gmail.com">Email</a> ·
+  <a href="https://auth.geeksforgeeks.org/user/mdshoaibansari0307">GeeksforGeeks</a> ·
+  <a href="https://www.instagram.com/shoaib_0657/">Instagram</a>
+</p>
 
-- I’m developing my skills in backend and systems engineering, with a focus on C++, databases, and vector search.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shoaib0657&label=Profile%20Visits&color=blue&style=for-the-badge" alt="Profile visits">
+</p>
 
-#### 📫 Connect with me:
-[<img src="https://img.icons8.com/color/48/000000/linkedin.png" width="3.5%"/>](https://www.linkedin.com/in/mohammad-shoaib-ansari-5830b1228/)  &nbsp; [<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" height="35" width="3.5%"/>](https://auth.geeksforgeeks.org/user/mdshoaibansari0307) &nbsp; [<img src="https://img.icons8.com/fluent/48/000000/instagram-new.png" width="3.5%"/>](https://www.instagram.com/shoaib_0657/)  &nbsp; <a href="mailto:mdshoaibansari0307@gmail.com"> <img src="https://img.icons8.com/fluent/48/000000/gmail.png" width="3.5%"/> 
+## Featured projects
 
-#### 👨🏻‍💻 Languages and Tools <br />
-<code><img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/angular/angular.png"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png"></code>
+<p align="center">
+  <a href="https://github.com/shoaib0657/citation-hnsw-entry-study"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shoaib0657/shoaib0657/HEAD/assets/citation-hnsw-entry-study-dark.svg"><img src="https://raw.githubusercontent.com/shoaib0657/shoaib0657/HEAD/assets/citation-hnsw-entry-study-light.svg" width="340" alt="Citation HNSW Entry Study: a paper on entry points in filtered HNSW search"></picture></a>
+  <a href="https://github.com/shoaib0657/book-my-event"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shoaib0657/shoaib0657/HEAD/assets/book-my-event-dark.svg"><img src="https://raw.githubusercontent.com/shoaib0657/shoaib0657/HEAD/assets/book-my-event-light.svg" width="340" alt="BookMyEvent: event-ticketing microservices in Java"></picture></a>
+  <a href="https://github.com/shoaib0657/vector-index-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shoaib0657/shoaib0657/HEAD/assets/vector-index-lab-dark.svg"><img src="https://raw.githubusercontent.com/shoaib0657/shoaib0657/HEAD/assets/vector-index-lab-light.svg" width="340" alt="Vector Index Lab: exact and HNSW search in C++20, in progress"></picture></a>
+  <a href="https://github.com/shoaib0657/foodmine"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shoaib0657/shoaib0657/HEAD/assets/foodmine-dark.svg"><img src="https://raw.githubusercontent.com/shoaib0657/shoaib0657/HEAD/assets/foodmine-light.svg" width="340" alt="FoodMine: full-stack food ordering app"></picture></a>
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=shoaib0657&show_icons=true&locale=en&layout=compact" /></p>
+<p align="center">
+  <a href="https://github.com/shoaib0657/citation-hnsw-entry-study/blob/HEAD/preprint/main.pdf">Read the HNSW paper (PDF)</a> ·
+  <a href="https://github.com/shoaib0657?tab=repositories">See all repositories</a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shoaib0657&show_icons=true&locale=en" alt="omdharme" /></p>
+## Languages and tools
 
-<h2 align="center">👨‍💻 Repositories 👨‍💻</h2>
-<br>
-<div width="100%" align="center">
-  <a align="left" href="https://github.com/shoaib0657/foodmine" title="FoodMine">
-    <img align="left" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=shoaib0657&repo=foodmine">
-  </a>
-  <a align="right" href="https://github.com/shoaib0657/code-collab-angular" title="Code Collab">
-    <img align="right" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=shoaib0657&repo=code-collab-angular">
-  </a>
-</div>
-<br/><br/><br/><br/><br/><br/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/cplusplus/cplusplus-original.svg" width="38" height="38" alt="C++" title="C++">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/c/c-original.svg" width="38" height="38" alt="C" title="C">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/java/java-original.svg" width="38" height="38" alt="Java" title="Java">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/python/python-original.svg" width="38" height="38" alt="Python" title="Python">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/typescript/typescript-original.svg" width="38" height="38" alt="TypeScript" title="TypeScript">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript" title="JavaScript">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/spring/spring-original.svg" width="38" height="38" alt="Spring Boot" title="Spring Boot">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/nodejs/nodejs-original.svg" width="38" height="38" alt="Node.js" title="Node.js">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/mysql/mysql-original.svg" width="38" height="38" alt="MySQL" title="MySQL">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/mongodb/mongodb-original.svg" width="38" height="38" alt="MongoDB" title="MongoDB">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/angular/angular-original.svg" width="38" height="38" alt="Angular" title="Angular">&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/docker/docker-original.svg" width="38" height="38" alt="Docker" title="Docker">&nbsp;
+</p>
 
-<h4 align="center">
-  <a href="https://github.com/shoaib0657?tab=repositories" title="Show Repositories">🔎 Show More 🔍</a>
-</h4>
+## GitHub activity
 
-<!--
-**shoaib0657/shoaib0657** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shoaib0657/shoaib0657/HEAD/assets/stats-dark.svg"><img src="https://raw.githubusercontent.com/shoaib0657/shoaib0657/HEAD/assets/stats-light.svg" width="340" alt="GitHub stats: stars, public repositories and contributions"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shoaib0657/shoaib0657/HEAD/assets/languages-dark.svg"><img src="https://raw.githubusercontent.com/shoaib0657/shoaib0657/HEAD/assets/languages-light.svg" width="340" alt="Languages I code in, by share of code"></picture>
+</p>
