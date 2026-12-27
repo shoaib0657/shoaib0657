@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  🏆 <b>LeetCode Knight</b> · 1,892 contest rating · 670+ problems solved in C++
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=shoaib0657&label=Profile%20Visits&color=blue&style=for-the-badge" alt="Profile visits">
 </p>
 
